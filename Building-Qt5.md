@@ -1,1 +1,2 @@
-I have no idea
+Follow these directions: [Qt Project Guide](http://qt-project.org/wiki/RaspberryPi_Beginners_guide)  
+The bash script they offer does not work at the moment because the link to the cross compiler download will 404
